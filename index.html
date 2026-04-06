@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+
+<head>
+<meta charset="UTF-8">
+<title></title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+
+<header>
+<h1>LangChain</h1>
+<p>Framework pour le développement d'applications d'intelligence artificielle générative</p>
+</header>
+
+
+<nav>
+<ul>
+<!-- <li><a href="#intro">Introduction</a></li> >
+<li><a href="#definition">Définition</a></li>
+<li><a href="#types">Composants</a></li>
+<li><a href="#fonctionnalites">Fonctionnalités</a></li>
+<li><a href="#technologies">Technologies</a></li>
+<li><a href="#applications">Applications</a></li>
+<li><a href="#avantages">Avantages</a></li>
+<li><a href="#limites">Limites</a></li-->
+</ul>
+</nav>
+
+
+<section id="intro">
+<h2>Introduction</h2>
+
+
+<p>L'intelligence artificielle générative a profondément transformé le développement logiciel ces dernières années. Les modèles de langage (LLM) comme GPT ou Claude sont au cœur de nombreuses applications, mais leur utilisation seule reste limitée.
+
+<p>LangChain </p> est un framework open-source qui permet de connecter ces modèles à des outils externes, des bases de données et des workflows complexes, afin de créer des applications intelligentes et autonomes.
+
+
+</p>
+
+
+<p>
+ <strong></strong>
+
+
+</p>
+
+
+</section>
+
+
+<section id="definition">
+
+
+<h2>Définition </h2>
+
+
+<p>LangChain est un framework de développement Python et JavaScript, créé en 2022 par Harrison Chase. Il fournit un ensemble de briques logicielles standardisées pour construire des applications alimentées par des LLMs.
+
+L'idée centrale est simple : un LLM seul ne peut que générer du texte. LangChain lui permet de raisonner, d'agir, de mémoriser et d'interagir avec le monde extérieur via des outils et des sources de données.
+
+
+</p>
+
+
+<p>
+
+
+</p>
+
+
+</section>
+
+
+<section id="types">
+
+
+<h2>Les composants</h2>
+
+
+<h3>Chains (Chaînes)</h3>
+<p>Assemblage séquentiel d'étapes de traitement : un prompt est envoyé au LLM, la réponse est parsée, puis transmise à l'étape suivante. C'est la brique de base pour tout traitement structuré.
+</p>
+
+
+<h3>Nodes (Nœuds)</h3>
+<p>Entités individuelles au sein d'une chaîne, chacune effectuant une tâche spécifique. Les nœuds peuvent représenter des prompts, des transformations de données, des appels API, etc.
+</p>
+<h3>Agents</h3>
+<p>Le LLM décide dynamiquement quels outils utiliser et dans quel ordre en fonction de la situation. C'est le composant central des applications autonomes capables de résoudre des tâches complexes
+</p>
+
+
+<h3>Memory (Mémoire)</h3>
+<p>Permet au modèle de conserver le contexte des échanges précédents. Indispensable pour les chatbots et assistants conversationnels cohérents sur la durée.</p>
+<h3>RAG — Retrieval-Augmented Generation</h3>
+<p>Connecte le LLM à des documents privés via une base de données vectorielle. Le modèle recherche les passages pertinents avant de répondre, ce qui améliore la précision et réduit les hallucinations.</p>
+<h3>LangGraph</h3>
+<p>Extension de LangChain pour des workflows avancés avec états, boucles et coordination multi-agents. Particulièrement utile pour les pipelines d'agents complexes</p>
+<h3>LangSmith</h3>
+<p>outil de monitoring et d'analyse pour les applications LangChain. Permet de suivre les performances, diagnostiquer les problèmes et optimiser les chaînes.</p>
+</section>
+
+
+<section id="fonctionnalites">
+
+
+<h2>Fonctionnalités principales</h2>
+<ul>
+<li>Orchestration de chaînes d'appels LLM (séquentielles ou parallèles)</li>
+<li>Gestion de la mémoire conversationnelle à court et long terme</li>
+<li>Intégration avec des bases de données vectorielles (Chroma, Pinecone, FAISS…)</li>
+<li>Création et gestion d'agents autonomes avec accès à des outils</li>
+<li>Chargement et découpage de documents (PDF, HTML, Word, CSV…)</li>
+<li>Support pour plusieurs langages de programmation (Python, JavaScript)</li>
+</ul>
+</section>
+<section id="technologies">
+<h2>Technologies utilisé</h2>
+<ul>
+<li>Python / JavaScript — langages principaux supportés</li>
+<li>OpenAI, Anthropic, Google Gemini, Mistral — LLMs compatibles</li>
+<li>FAISS, Chroma, Pinecone, Weaviate — bases de données vectorielles</li>
+<li>LangGraph — orchestration de workflows d'agents avec états</li>
+<li>LangSmith — outil de monitoring et d'analyse</li>
+<li>Pydantic — validation et structuration des sorties du modèle</li>
+</ul>
+</section>
+<section id="applications">
+<h2>Applications de LangChain</h2>
+<ul>
+<li>Chatbots intelligents avec mémoire et accès à des données internes</li>
+<li>Assistants virtuels autonomes</li>
+<li>Systèmes de recommandation basés sur le langage</li>
+<li>Applications de traitement du langage naturel (NLP)</li>
+<li>Plateformes d'automatisation d'entreprises</li>
+</ul>
+</section>
+<section id="avantages">
+<h2>Avantages</h2>
+<ul>
+<li>Framework open-source avec une large communauté active</li>
+<li>Facilité d'utilisation et d'intégration</li>
+<li>Flexibilité pour personnaliser les chaînes et les agents</li>
+<li>Support pour plusieurs langages de programmation</li>
+<li>Intégration avec des outils et des bases de données populaires</li>
+</ul>
+</section>
+<section id="limites">
+<h2>Limites</h2>
+<ul>
+<li>Complexité de la gestion des workflows complexes</li>
+<li>Dépendance aux API des fournisseurs de LLM</li>
+<li>nécessité d'une formation approfondie pour une utilisation optimale</li>
+</ul>
+</section>
+<footer>
+<p>© 2026 - LangChains</p>
+            <p style="margin-top: 10px; opacity: 0.8;"></p>
+</footer>
+
+
+</body>
+</html>
+
+
